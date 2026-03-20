@@ -1,2 +1,1 @@
-mensagem = 'Hello git'
-print(mensagem)
+print('Olá GitHub!')
